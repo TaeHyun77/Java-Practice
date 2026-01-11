@@ -9,6 +9,7 @@ public class CustomThread extends Thread{
         this.number = number;
     }
 
+    // set()과 get()을 사용한 threadLocal 사용
     @Override
     public void run() {
         int initValue = threadLocal.get();
