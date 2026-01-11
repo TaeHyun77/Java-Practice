@@ -11,7 +11,7 @@ public class JavaPracticeApplication {
 
 		for (int number = 0; number <= 5; number++) {
 			CustomThread ct = new CustomThread(number);
-			ct.start();
+			ct.start(); // run은 start()로 실행
 		}
 	}
 }
